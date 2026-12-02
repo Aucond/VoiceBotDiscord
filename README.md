@@ -13,7 +13,7 @@ Create a second voice channel on your Discord server. Name it ➕ Custom to dist
 Right-click the category containing ➕ Custom and open Edit Category → Permissions. Add your bot's role and grant it Manage Permissions (Manage Permissions / Manage Roles) and Send Messages. Make sure the bot also has View Channels, Manage Channels, Connect, and Move Members permissions in this category. Members must have permission to read message history so they can see the previously published control panel. You do not need to grant the bot Administrator permissions.
 Start a single instance of the bot from its folder and provide both channel IDs, separated by a space. Replace both example numbers with your actual IDs. The first ID is the existing voice entry channel, and the second is the ➕ Custom channel.
 powershell
-.\.venv\Scripts\python.exe .\voice_bot.py 123456789012345678 987654321098765432
+.\.venv\Scripts\python.exe .\voice_bot.py ID_ROOM1  ID_ROOM2
 
 Enter the same token you used previously. PowerShell should display two lines showing the entry voice channels. Running the bot with just one ID still works if you only want one entry voice channel.
 
